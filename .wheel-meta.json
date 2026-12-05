@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1097,
+  "structure": "umbrella",
+  "slug": "sydneytrees-112",
+  "project": "tree-services-sydney-materials-compared-30d2d62d3a28751ed28692f",
+  "parent_t1_ref": "sydneytrees-155",
+  "node_role": "feeder",
+  "money_target": "sydneytrees.net.au",
+  "primary_kw": "tree services sydney materials compared",
+  "intended_url": "https://sitesau.github.io/sydneytrees-112/",
+  "tier": "T2",
+  "writeback_nonce": "1cf51f93d97ab198",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/tree-services-sydney-quotes-explained-0419dfd53c67b7711ed85a5c3/",
+      "anchor": "the related resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
